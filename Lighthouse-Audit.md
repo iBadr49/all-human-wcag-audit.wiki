@@ -13,13 +13,11 @@ Dit waren de problemen uit de lighthouse test. <br>
 Oplossing:
 
 <br> <br>
-
 **Names & Labels** <br>
 2- Image elements do not have [alt] attributes - Een ALT attribuut biedt mogelijkheid om een omschrijving toe te voegen aan afbeeldingen. <br>
 Oplossing:
 
 <br> <br>
-
 **Contrast** <br>
 3- Background and foreground colors do not have a sufficient contrast ratio - Het kleurcontrast tussen voor en achtergrond is niet groot genoeg, dat is slecht te lezen voor mensen met een visuele beperking. <br>
 Oplossing: 
