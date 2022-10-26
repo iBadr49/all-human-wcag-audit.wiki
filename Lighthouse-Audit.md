@@ -1,4 +1,4 @@
-# Lighthouse Test
+# Lighthouse Accessibility
 ## ViniMini Website (TEST)
 
 <img src="https://user-images.githubusercontent.com/112857932/197503757-5387500e-3ec8-4b97-9767-115486fc2d42.png" width=100% >
