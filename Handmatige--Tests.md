@@ -7,8 +7,11 @@ De afbeeldingen kunnen misschien met een betere alts genoemd worden. En was beet
 list.item in het menu en dat is wel vervelend.
 
 ## Interactieve elements
-De interactieve elementen op de website (linkjes,knoppen/buttons) zijn wel goed te onderscheiden met een normaal tekst. linkjes en buttons hebben allemaal een hover-effect, zo is het makkelijk te onderscheiden.
+De interactieve elementen op de website (linkjes, knoppen en buttons) zijn wel goed te onderscheiden met een normaal tekst. linkjes en buttons hebben allemaal een hover-effect, zo is het makkelijk te onderscheiden.
 
 ## Headings and landmarks
+ViniMini website is niet goed of lekker opgebouwd, ze hebben gebruik gemaakt van een header/main/footer en veel (div) elementen gebruikt. En ze hebben niet gebruikt gemaakt van een H1, gelijk begonnen met een h2 en h3, voor de footer hebben ze een h4 gebruikt. Maar met een screenreader wat het wel makkelijk om door de pagina heen te gaan.
 
+## Conclusie
+Met een Accessibility van 82%, kan er nog veel verbeterd worden aan de vinimini website voor toegankelijkheid. Zoals de screenreader om door de pagina te kunnen tabben kan beter, de hiërarchie kan zeker nog beter.                          
 
