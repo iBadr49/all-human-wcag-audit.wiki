@@ -16,9 +16,7 @@
 ### **Names & Labels** <br>
 2- Image elements do not have [alt] attributes - Een ALT attribuut biedt mogelijkheid om een omschrijving toe te voegen aan afbeeldingen. <br>
 **Oplossing:** Een beschrijving van de afbeeldingen in het Alt attribuut zetten. <br>
-3- Links do not have a discernible name -  <br>
-**Oplossing:** 
-
+3- Links do not have a discernible name.
 ***
 
 ### **Contrast** <br>
